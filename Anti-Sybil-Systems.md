@@ -5,6 +5,7 @@ Structural Properties:
 www.cs.cornell.edu/lorenzo/papers/Alvisi13SoK.pdf
 
 Systems:
+* [SybilScar](https://arxiv.org/pdf/1803.04321.pdf)
 * [SybilRank](https://www.usenix.org/node/162978)
 * [SybilInfer](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.149.6318)
 * [SybilDefender](https://pdfs.semanticscholar.org/7606/64eab41125b06692a95832961bc5473d2aae.pdf)
