@@ -6,6 +6,7 @@ www.cs.cornell.edu/lorenzo/papers/Alvisi13SoK.pdf
 
 Systems:
 * [SybilScar](https://arxiv.org/pdf/1803.04321.pdf)
+* [SybilUncover](https://onlinelibrary.wiley.com/doi/full/10.1002/spy2.19)
 * [SybilRank](https://www.usenix.org/node/162978)
 * [SybilInfer](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.149.6318)
 * [SybilDefender](https://pdfs.semanticscholar.org/7606/64eab41125b06692a95832961bc5473d2aae.pdf)
