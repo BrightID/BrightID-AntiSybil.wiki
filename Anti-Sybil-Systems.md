@@ -5,7 +5,7 @@ Structural Properties:
 www.cs.cornell.edu/lorenzo/papers/Alvisi13SoK.pdf
 
 Pruning and Seed Selection:
-* [Pruning and Regularization](http://proceedings.mlr.press/v45/Zhang15b.pdf)
+* [Pruning and Regularization](https://proceedings.mlr.press/v45/Zhang15b.html)
 * [Seed selection and Pruning](https://www.researchgate.net/publication/303789185_Trust-Based_Sybil_Nodes_Detection_with_Robust_Seed_Selection_and_Graph_Pruning_on_SNS)
 
 Systems:
